@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.14.0",
+      "resolvedVersion": "1.18.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -13,17 +13,17 @@
       "name": "dna-vscode",
       "package": "@ggdna/dna-vscode",
       "ecosystem": "node",
-      "resolvedVersion": "0.4.0",
+      "resolvedVersion": "0.6.0",
       "via": null,
-      "hash": "0xb1b916118eb63333"
+      "hash": "0x46884c4501b1446f"
     },
     {
       "name": "dna-scripts",
       "package": "@ggdna/dna-scripts",
       "ecosystem": "node",
-      "resolvedVersion": "0.3.0",
+      "resolvedVersion": "0.5.0",
       "via": null,
-      "hash": "0xe3092339b83504a1"
+      "hash": "0x9463bfb42bfd4adf"
     },
     {
       "name": "self",
@@ -36,26 +36,33 @@
   ],
   "claude": {
     "claudeMdInclude": null,
-    "claudeMdFromDna": false
+    "claudeMdFromDna": false,
+    "blockHash": null
   },
-  "baseVersion": "1.14.0",
+  "baseVersion": "1.18.0",
   "baseHash": "0x6883da335b415f9d",
+  "configHash": "0xae3e52dd6346e3b8",
+  "gitignoreHash": "0x8f15608845415ca7",
   "instances": [
     {
       "path": ".claude/skills/scripts/SKILL.md",
-      "hash": "0xb3a1e3c4a4fcc5b3"
+      "hash": "0xa850a8375996b783"
     },
     {
       "path": ".claude/skills/vscode/SKILL.md",
-      "hash": "0x290f2df1a04d164f"
+      "hash": "0xe4de5d770a7c3b6a"
     },
     {
       "path": ".prettierignore",
-      "hash": "0x5214536973c2c681"
+      "hash": "0xd03820373985a7f7"
     },
     {
       "path": ".prettierrc",
       "hash": "0xfa45e43326f76a9c"
+    },
+    {
+      "path": ".pubignore",
+      "hash": "0x9b8146e69d9d4d2d"
     },
     {
       "path": ".vscode/extensions.json",
@@ -66,12 +73,28 @@
       "hash": "0x04cb5d1711f9d490"
     },
     {
-      "path": "doc/guides/scripts-guide.md",
+      "path": "doc/de/guides/scripts-guide.md",
+      "hash": "0x680db5b7744e52b8"
+    },
+    {
+      "path": "doc/de/guides/vscode-guide.md",
+      "hash": "0x02023635056c42ad"
+    },
+    {
+      "path": "doc/en/guides/scripts-guide.md",
       "hash": "0x8214465c65ab90a9"
     },
     {
-      "path": "doc/guides/vscode-guide.md",
+      "path": "doc/en/guides/vscode-guide.md",
       "hash": "0x93b9344290ecc83b"
+    },
+    {
+      "path": "doc/fa/guides/scripts-guide.md",
+      "hash": "0x672b42f51166a449"
+    },
+    {
+      "path": "doc/fa/guides/vscode-guide.md",
+      "hash": "0xfbc69741add3729d"
     },
     {
       "path": "scripts/delete-feature-branch.js",
@@ -83,7 +106,7 @@
     },
     {
       "path": "scripts/functions/current-branch.js",
-      "hash": "0x52f1a17073b3671e"
+      "hash": "0x52d3d4a8c3837819"
     },
     {
       "path": "scripts/functions/directories.js",
@@ -103,11 +126,11 @@
     },
     {
       "path": "scripts/functions/is-main-up-to-date.js",
-      "hash": "0x335162956bbe80e4"
+      "hash": "0x28c6fafaf5fb0b1d"
     },
     {
       "path": "scripts/functions/pull-request-url.js",
-      "hash": "0xb2623f92722d4166"
+      "hash": "0x2fe5d44610e8254b"
     },
     {
       "path": "scripts/functions/run-command.js",
